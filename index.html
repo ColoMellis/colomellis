@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ColoMellis IA Solutions</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #e0e0e0;
+      background: #0d0d0d;
+      margin-top: 240px; /* compensación por el header fijo */
+    }
+
+    header {
+      background: url("logo.png") no-repeat center center;
+      background-size: cover;
+      padding: 100px 20px 140px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      filter: brightness(1.3) contrast(1.1);
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4);
+    }
+
+    header p {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      font-size: 24px;
+      font-weight: 600;
+      color: #fff;
+      text-shadow: 0 0 12px #ff3399, 0 0 20px #00ff99;
+      margin: 0;
+      max-width: 95%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .service img {
+      max-width: 70px;
+      margin-bottom: 6px;
+    }
+
+    .service h3 {
+      font-family: 'Baskerville', serif;
+      font-weight: 600;
+      text-decoration: none; /* quitar subrayado */
+      color: #e0e0e0;
+    }
+
+    .details {
+      background: rgba(0,0,0,0.7);
+      padding: 30px;
+      margin: 20px auto;
+      text-align: center;
+      max-width: 900px;
+      border-radius: 10px;
+      scroll-margin-top: 260px;
+    }
+
+    .details h2 {
+      text-decoration: underline;
+      color: #00ff99;
+      text-shadow: 0 0 6px #ff3399, 0 0 12px #ff66cc;
+      margin-bottom: 15px;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    .contact {
+      background: linear-gradient(90deg, #ff3399, #00ff99);
+      padding: 40px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .contact h2 {
+      font-family: 'Orbitron', sans-serif;
+      margin-bottom: 20px;
+    }
+
+    .contact a {
+      font-size: 20px;
+      font-weight: 600;
+      color: #111;
+      background: #fff;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .contact a:hover {
+      background: #00ff99;
+      color: #111;
+    }
+
+    footer {
+      background: #0d0d0d;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    footer img {
+      height: 32px;
+      margin: 0 10px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p>Tecnología que transforma ideas en resultados.</p>
+  </header>
+
+  <!-- Sección Sobre Nosotros -->
+  <section class="details" id="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      ColoMellis IA Solutions es una empresa tecnológica argentina especializada en el desarrollo de soluciones inteligentes, accesibles y orientadas al crecimiento empresarial.<br><br>
+      Nuestra propuesta se basa en integrar la creatividad humana con la precisión de la inteligencia artificial, generando herramientas que optimizan procesos, potencian resultados y acompañan la evolución digital de nuestros clientes.<br><br>
+      Aspiramos a posicionarnos como referentes en innovación aplicada, ofreciendo tecnología que no solo resuelve, sino que transforma. En ColoMellis, entendemos que la IA debe ser funcional, estratégica y cercana: una extensión natural de las capacidades humanas al servicio de la eficiencia y la competitividad.
+    </p>
+  </section>
+
+  <section class="services">
+    <a href="#diseno" class="service"><img src="2.png"><h3>Diseño Web</h3></a>
+    <a href="#google" class="service"><img src="1.png" alt="Google G"><h3>Integración con Google</h3></a>
+    <a href="#chatbots" class="service"><img src="3.png"><h3>Chatbots IA</h3></a>
+    <a href="#backoffice" class="service"><img src="4.png"><h3>Automatización Back-Office</h3></a>
+    <a href="#leads" class="service"><img src="5.png"><h3>Gestión de Leads</h3></a>
+    <a href="#analisis" class="service"><img src="6.png"><h3>Análisis de Datos</h3></a>
+    <a href="#agentes" class="service"><img src="7.png"><h3>Agentes IA</h3></a>
+    <a href="#omnicanal" class="service"><img src="8.png"><h3>Integración Omnicanal</h3></a>
+    <a href="#consultoria" class="service"><img src="9.png"><h3>Consultoría Estratégica</h3></a>
+  </section>
+
+  <!-- Descripciones optimizadas -->
+  <section class="details" id="diseno"><h2>Diseño Web</h2><p>Desarrollamos sitios web modernos, responsivos y optimizados para SEO, que convierten visitantes en clientes.</p></section>
+  <section class="details" id="google"><h2>Integración con Google</h2><p>Conectamos tu negocio con el ecosistema Google para potenciar visibilidad, productividad y análisis inteligente.</p></section>
+  <section class="details" id="chatbots"><h2>Chatbots IA</h2><p>Automatizamos la atención al cliente con chatbots disponibles 24/7, mejorando la experiencia y reduciendo costos.</p></section>
+  <section class="details" id="backoffice"><h2>Automatización Back-Office</h2><p>Digitalizamos procesos internos para ahorrar tiempo, reducir errores y aumentar la eficiencia operativa.</p></section>
+  <section class="details" id="leads"><h2>Gestión de Leads</h2><p>Organizamos y potenciamos tus oportunidades de negocio con seguimiento inteligente y mayor tasa de conversión.</p></section>
+  <section class="details" id="analisis"><h2>Análisis de Datos</h2><p>Transformamos datos en decisiones estratégicas, detectando tendencias y generando ventajas competitivas.</p></section>
+  <section class="details" id="agentes"><h2>Agentes IA</h2><p>Desarrollamos asistentes virtuales personalizados que escalan tu atención y fidelizan clientes.</p></section>
+  <section class="details" id="omnicanal"><h2>Integración Omnicanal</h2><p>Unificamos todos tus canales de comunicación para ofrecer experiencias consistentes y mejorar la gestión de clientes.</p></section>
+  <section class="details" id="consultoria"><h2>Consultoría Estratégica</h2><p>Definimos estrategias digitales claras y sostenibles para optimizar recursos y acelerar el crecimiento de tu negocio.</p></section>
+
+  <section class="contact">
+    <h2>Contacto</h2>
+    <a href="mailto:colomellis@outlook.com">colomellis@outlook.com</a>
+  </section>
+
+  <footer>
+    <p>© 2026 ColoMellis IA Solutions - Marca Registrada</p>
+    <img src="11.png" alt="Microsoft">
+    <img src="10.png" alt="Nvidia">
+    <img src="12.png" alt="OpenAI">
+    <img src="13.png" alt="Google">
+    <img src="14.png" alt="Amazon">
+    <img src="15.png" alt="IBM">
+  </footer>
+</body>
+</html>
+
